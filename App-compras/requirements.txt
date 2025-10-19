@@ -1,0 +1,23 @@
+# Arquivo de dependências para o Gerenciador de Lista de Compras
+# Interface Web com Streamlit
+
+# Dependências principais
+streamlit>=1.28.0
+pandas>=1.5.0
+plotly>=5.15.0
+
+# Python 3.7+ é necessário para:
+# - Type hints avançados
+# - Generic types
+# - Enum support
+# - f-strings
+
+# Dependências opcionais para desenvolvimento:
+# pytest>=6.0.0          # Para testes unitários
+# black>=21.0.0           # Para formatação de código
+# flake8>=3.8.0           # Para linting
+# mypy>=0.800             # Para verificação de tipos
+
+# Para executar o projeto:
+# pip install -r requirements.txt
+# streamlit run app/streamlit_app.py
